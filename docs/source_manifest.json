@@ -1,0 +1,708 @@
+{
+  "organized_on": "2026-12-23",
+  "origin": "live board publishing copy, retrieved through VS Code Remote SSH",
+  "files": [
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/dataget/dataget/__init__.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/dataget/dataget/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/dataget/dataget/DATAGET1.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/dataget/dataget/DATAGET1.py",
+      "sha256": "19e906d11e27f6eb88f29e3db1073428d9f88d87bb2e586e579936efb6f38b2a",
+      "bytes": 5323
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/dataget/dataget/robot_info_listener.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/dataget/dataget/robot_info_listener.py",
+      "sha256": "e894c28da26504d58ad3fc9aad83f61a6af22e6d7860daee27342c624d0ad710",
+      "bytes": 2222
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/dataget/dataget/robot_info_listener1.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/dataget/dataget/robot_info_listener1.py",
+      "sha256": "d91267700186397359c32bca5b5342c102cb1853a13d778e0ece243c5c17f853",
+      "bytes": 2431
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/dataget/dataget/yolozk(xz).py",
+      "repository_path": "diablo_ws/src/diablo_ros2/dataget/dataget/yolozk(xz).py",
+      "sha256": "73da7b3883f47b0316487a9c98bc37314282ac014650ec23d06f5fb5c2603cf0",
+      "bytes": 4780
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/dataget/dataget/yolozk.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/dataget/dataget/yolozk.py",
+      "sha256": "c75641f9bfd148f40bb907988b17403de48b0f1ad558fe93e22ee2fc6406433f",
+      "bytes": 5246
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/dataget/dataget/yolozkrotate.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/dataget/dataget/yolozkrotate.py",
+      "sha256": "652c0b38c31100ea9f44df3c1177fc43b5189ca9c600b70ea56f17588852282b",
+      "bytes": 4632
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/dataget/dataget/zikong.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/dataget/dataget/zikong.py",
+      "sha256": "1d050dc7f1bb012e992d990b7872a0260a00b0ee67d2cdf109e699d70e277398",
+      "bytes": 1905
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/dataget/package.xml",
+      "repository_path": "diablo_ws/src/diablo_ros2/dataget/package.xml",
+      "sha256": "0be3a47820b494b9ab4b8d5171fb8d62c9ba89bdd67bc444f024fb6470dc8e21",
+      "bytes": 742
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/dataget/resource/dataget",
+      "repository_path": "diablo_ws/src/diablo_ros2/dataget/resource/dataget",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/dataget/setup.cfg",
+      "repository_path": "diablo_ws/src/diablo_ros2/dataget/setup.cfg",
+      "sha256": "afec01063e9f543f38b8b641b328b26a47ffe9a6c23f0225505b3d713923cc4b",
+      "bytes": 83
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/dataget/setup.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/dataget/setup.py",
+      "sha256": "83b10cc6d150382d77b70e92abd993070f1d9fc85b80e87c535a69efd102f0eb",
+      "bytes": 809
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/dataget/test/test_copyright.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/dataget/test/test_copyright.py",
+      "sha256": "977a2313a0ae218ef9e2b944347d2b8f7aba43447283d2a832391f9904fd37e9",
+      "bytes": 790
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/dataget/test/test_flake8.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/dataget/test/test_flake8.py",
+      "sha256": "37a813a0507f0ce51a2d0b57312d2cc078a0307a3ca85580ea801b0d2f9755d2",
+      "bytes": 884
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/dataget/test/test_pep257.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/dataget/test/test_pep257.py",
+      "sha256": "e8b88d49ee296987b1b40069f81019b5fa09b1aa1bfee9a1faae45bb5cf53eda",
+      "bytes": 803
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/CMakeLists.txt",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/CMakeLists.txt",
+      "sha256": "47c621992eefdb1503e65e9bdb31368764a2b4e27956b4312d503d2f72ebcd82",
+      "bytes": 1462
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/include/diablo_battery.hpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/include/diablo_battery.hpp",
+      "sha256": "bfc20fabce15716542d6f01480467e1dc33fa74dca9ee7360bc93c27a3a4eae2",
+      "bytes": 970
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/include/diablo_body_state.hpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/include/diablo_body_state.hpp",
+      "sha256": "0e4cc9fbe0c930f84f809bc1598d5d5f652ca34347dc0fe114476bfa9972daa3",
+      "bytes": 986
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/include/diablo_imu.hpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/include/diablo_imu.hpp",
+      "sha256": "1e032c267cb795e47888805f920fd0447565b5287c5ed1ffe343f5789c371090",
+      "bytes": 1142
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/include/diablo_legmotors.hpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/include/diablo_legmotors.hpp",
+      "sha256": "7ee33af02f1f941a670f3a0aa98f9704ae63e276f203618d88cdd429fbf9cebd",
+      "bytes": 962
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/package.xml",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/package.xml",
+      "sha256": "5b58686db072d7a557b528040898e108ebcff5566f7d670cdfba6cb60a6c6ddc",
+      "bytes": 792
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/src/diablo_battery.cpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/src/diablo_battery.cpp",
+      "sha256": "974a7a87090aaffb79f5def873386aa70dbf9b94852680ceaebf6e23b41f740f",
+      "bytes": 1722
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/src/diablo_body_state.cpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/src/diablo_body_state.cpp",
+      "sha256": "f9bcf9dcb7ea2b9c34ca865b53ae62f97ed0d2c829387295eda540781d063148",
+      "bytes": 1833
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/src/diablo_imu.cpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/src/diablo_imu.cpp",
+      "sha256": "ce81e35764f30274e118e8df5ee8f332b537a334dc963abe03fa6c02944b5e2c",
+      "bytes": 4043
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/src/diablo_legmotors.cpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_ception/diablo_body/src/diablo_legmotors.cpp",
+      "sha256": "8c0cf0e56337904a29fff80ccc7700526cf0e158f979e7a172c9b33befaa945a",
+      "bytes": 3654
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_ception/README.md",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_ception/README.md",
+      "sha256": "36788a962ffbbdbb2da63d427699e23cf16208382d9b3d11ef54466db2c05c33",
+      "bytes": 626
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/CMakeLists.txt",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/CMakeLists.txt",
+      "sha256": "f8aaf2af5d412a8651fbc04c11cf5ec9b2df634261240daab767263b447dfbd9",
+      "bytes": 1422
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/onboard_sdk_uart_protocol.h",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/onboard_sdk_uart_protocol.h",
+      "sha256": "e235496b39ede09e1c88f8a1675a9ff728ed24486be34af2d5f7cf1f38753851",
+      "bytes": 12217
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_crc.hpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_crc.hpp",
+      "sha256": "751285306efcc6bf957cbaf9cf5413100c530e0403fa852fa8479a700cfdf9aa",
+      "bytes": 535
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_ddj_m15.hpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_ddj_m15.hpp",
+      "sha256": "8163f1faef71cd5f6deaa396e9f67146fe19f737bf17b0294ae320a9325115a4",
+      "bytes": 1518
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_hal.hpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_hal.hpp",
+      "sha256": "08808fb26aef3cb28c36c6389678b775c7df7ef8c6494e7be80fb7344a5b5c26",
+      "bytes": 6740
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_header.hpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_header.hpp",
+      "sha256": "03c553bebc8b7245fc174e56b3fefef037158a06363c1f168cb626d33b6793b0",
+      "bytes": 1091
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_movement.hpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_movement.hpp",
+      "sha256": "1aa8eed3f50ec7d9ebe252c18d6b782f486c21e7de7113df5809e67a74bc042b",
+      "bytes": 4652
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_telemetry.hpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_telemetry.hpp",
+      "sha256": "973d248f6f92936dbf37957d96fbbe85b42be9769fdb5d7694cbf50a546520ed",
+      "bytes": 6664
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_vehicle.hpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_vehicle.hpp",
+      "sha256": "a050d101b2c96388011f947411f68456334ecce4d0094e9db902c4acb422d2de",
+      "bytes": 687
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_virtual_rc.hpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/diablo_tools/osdk_virtual_rc.hpp",
+      "sha256": "8a362e97595bb7352430e9deb124d7305a8b8ca4bc9550a2bed677251812d9de",
+      "bytes": 2947
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/VulcanSerial/Exception.hpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/VulcanSerial/Exception.hpp",
+      "sha256": "223cd8dba80b99d58a9148bdcd68429b68e15687d80b4dc724cf9dddb8d6935f",
+      "bytes": 1037
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/VulcanSerial/SerialPort.hpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/include/diablo_utils/VulcanSerial/SerialPort.hpp",
+      "sha256": "e31e02b335dc70bc3695fa1443afa96c1b1da3f3086cedefecced823ce522125",
+      "bytes": 9857
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/package.xml",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/package.xml",
+      "sha256": "8c852d88f7dc2199451eb55568332d81df4ccec608eaba5e9fa3641f246a6e6a",
+      "bytes": 657
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/diablo_tools/osdk_crc.cpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/diablo_tools/osdk_crc.cpp",
+      "sha256": "11c0c1e23f81c21b5fd0623f8901808de5f8a20b0da6676ef64fc41f6bbd3c6c",
+      "bytes": 3097
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/diablo_tools/osdk_hal.cpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/diablo_tools/osdk_hal.cpp",
+      "sha256": "403e96b892e8c69b132b92504dd50d113db8cbbba2de9c1ffcffc675c7c346c1",
+      "bytes": 7061
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/diablo_tools/osdk_log.cpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/diablo_tools/osdk_log.cpp",
+      "sha256": "fee096640897c533db9d95add8073258a6d4c942a006e4d158ef4bc0c017f914",
+      "bytes": 4099
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/diablo_tools/osdk_movement.cpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/diablo_tools/osdk_movement.cpp",
+      "sha256": "951a6fe820f7762b7e0f5773ff851bbd20d0530ac724bc3f8c3667c20625de60",
+      "bytes": 9796
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/diablo_tools/osdk_telemetry.cpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/diablo_tools/osdk_telemetry.cpp",
+      "sha256": "40045afa78cfdfe3644e6e31d9a6e479ac1a828f2f9bfd38f2a6a869e3743b32",
+      "bytes": 13139
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/diablo_tools/osdk_vehicle.cpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/diablo_tools/osdk_vehicle.cpp",
+      "sha256": "40eb86c18b5aaf5daf52040eee078820dcaf3abc5bd8850c8d31f5b90c89f4d7",
+      "bytes": 527
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/diablo_tools/osdk_virtual_rc.cpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/diablo_tools/osdk_virtual_rc.cpp",
+      "sha256": "2085c86881596901896a3bf1a664b0da68be11c33e46226536a05ed21748bbeb",
+      "bytes": 3788
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/SerialPort/SerialPort.cpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/diablo_utils/src/SerialPort/SerialPort.cpp",
+      "sha256": "2b34dfe5667e46dcaa80a6f760a426eeefebb5929fe110f4bb11ab26b20e5e7b",
+      "bytes": 14579
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_common/README.md",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_common/README.md",
+      "sha256": "cd372d180161a75f9d39d2740f12c17027540810e95ab4820c5797b829c68655",
+      "bytes": 1165
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interaction/diablo_ctrl/CMakeLists.txt",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interaction/diablo_ctrl/CMakeLists.txt",
+      "sha256": "8a20c425bfa8bbb1ea6ed27875834030ddc985cf6408f4ff85180a279bfcebe3",
+      "bytes": 1696
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interaction/diablo_ctrl/include/diablo_ctrl.hpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interaction/diablo_ctrl/include/diablo_ctrl.hpp",
+      "sha256": "5237545190f041a7519d9e1df8a5197d174b8a520a3827f9cc1bd5260cd2e55c",
+      "bytes": 1860
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interaction/diablo_ctrl/package.xml",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interaction/diablo_ctrl/package.xml",
+      "sha256": "9804df4a9c0affa7fdf10c558fe7e6572701060d0ce35f13ccb770637e6fb3d5",
+      "bytes": 743
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interaction/diablo_ctrl/src/diablo_ctrl.cpp",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interaction/diablo_ctrl/src/diablo_ctrl.cpp",
+      "sha256": "c8c3e32488763feb4568b71df2ffd6c5751a2c18cbfe1ab0f447d293ae6b06fa",
+      "bytes": 4324
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/diablo_teleop/__init__.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/diablo_teleop/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/diablo_teleop/teleop.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/diablo_teleop/teleop.py",
+      "sha256": "4c5788f38824295be30ea8afdcfb33e65124c3bb059e041c54633617e3f5f364",
+      "bytes": 4608
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/package.xml",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/package.xml",
+      "sha256": "cd1be00e5e75a6c4aa5c6a93c171678a3a42e2730b436880c75b63fc94e0e853",
+      "bytes": 693
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/resource/diablo_teleop",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/resource/diablo_teleop",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/setup.cfg",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/setup.cfg",
+      "sha256": "e281bd62145c08c635f95ae131770dac7669056ce66b61f58bf5e1e4958158a2",
+      "bytes": 96
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/setup.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/setup.py",
+      "sha256": "af277dfd00c458a7de96dd9ef3f347263d5f9f302149792e589294ffe44154d8",
+      "bytes": 680
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/test/test_copyright.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/test/test_copyright.py",
+      "sha256": "29d0f02b3364c35a75042db8edf9cc80eae16fc7b6c5f4f58422bada74bca2e8",
+      "bytes": 791
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/test/test_flake8.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/test/test_flake8.py",
+      "sha256": "37a813a0507f0ce51a2d0b57312d2cc078a0307a3ca85580ea801b0d2f9755d2",
+      "bytes": 884
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/test/test_pep257.py",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interaction/diablo_teleop/test/test_pep257.py",
+      "sha256": "e8b88d49ee296987b1b40069f81019b5fa09b1aa1bfee9a1faae45bb5cf53eda",
+      "bytes": 803
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interaction/README.md",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interaction/README.md",
+      "sha256": "07c28263e247f818d9976ab1402feb2c6c7a0e593de091b5a7df295038f5e6ac",
+      "bytes": 1756
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interfaces/ception_msgs/CMakeLists.txt",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interfaces/ception_msgs/CMakeLists.txt",
+      "sha256": "b15e516058f31f92aea1cfc4c36a634f09442fbc9f023c1ccf967b61dc33cc29",
+      "bytes": 432
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interfaces/ception_msgs/msg/IMUEuler.msg",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interfaces/ception_msgs/msg/IMUEuler.msg",
+      "sha256": "47d5f2ead5b2caf876a7123baf963c6d23dd447ab61217cd76c77b61b6b68cbd",
+      "bytes": 65
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interfaces/ception_msgs/package.xml",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interfaces/ception_msgs/package.xml",
+      "sha256": "5c5167d944f210eecff79678707ea184601464d89119754444472d181dadcc71",
+      "bytes": 668
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interfaces/detectionresult/CMakeLists.txt",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interfaces/detectionresult/CMakeLists.txt",
+      "sha256": "4ed4c35251690bba1cdde6209a2aec38febee4bcac4152883d8a343d096cb0c5",
+      "bytes": 414
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interfaces/detectionresult/msg/DetectionResult.msg",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interfaces/detectionresult/msg/DetectionResult.msg",
+      "sha256": "ed4111356a394ab132cbe421343beb1a1d45854457bca25c8c14b7a3fb6ba977",
+      "bytes": 61
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interfaces/detectionresult/package.xml",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interfaces/detectionresult/package.xml",
+      "sha256": "f39d93a89c0f2133b9a75537047d533e87a18cd9f657361d4388b62da7d469a5",
+      "bytes": 698
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/CMakeLists.txt",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/CMakeLists.txt",
+      "sha256": "8dff5e3456cf124811e0e500fd4b6e4244a7a82af48624e836331f4f3063d1f3",
+      "bytes": 480
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/msg/CtrlPlot.msg",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/msg/CtrlPlot.msg",
+      "sha256": "8bce968d56f26f8c4a347fd4ba2933d156728676e88f7f2bd7c9d1922ea9a05f",
+      "bytes": 38
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/msg/LegMotors.msg",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/msg/LegMotors.msg",
+      "sha256": "9456677ad7bd4d4bc0e87d4d523b63a061ad64b77157e6d3298f93f622e2c6b7",
+      "bytes": 658
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/msg/MotionCtrl.msg",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/msg/MotionCtrl.msg",
+      "sha256": "a347514bd800ca44a7f7028823d58e8298f83d45ad9fb900b846384f1f28dba2",
+      "bytes": 62
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/msg/MovementCtrlData.msg",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/msg/MovementCtrlData.msg",
+      "sha256": "0199d423be5c8a6794eb27a3855f0f080d8bfe3d9aacc3466c401fdc59c0581a",
+      "bytes": 139
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/msg/MovementCtrlMode.msg",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/msg/MovementCtrlMode.msg",
+      "sha256": "152879c4794f4aa24a14e6f706a307afc1324a7703dbd32c18fdb592063e6fa5",
+      "bytes": 170
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/msg/RobotStatus.msg",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/msg/RobotStatus.msg",
+      "sha256": "bb37e10f485815bb81865688c20568b7132030b053e945fa96cda43ef821345e",
+      "bytes": 104
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/package.xml",
+      "repository_path": "diablo_ws/src/diablo_ros2/diablo_interfaces/motion_msgs/package.xml",
+      "sha256": "4068bef41dc8b3736bc524c8ce52a307a69fd1dca8a55cbea623305368f5c693",
+      "bytes": 659
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/docs/docs_en/README_EN.md",
+      "repository_path": "diablo_ws/src/diablo_ros2/docs/docs_en/README_EN.md",
+      "sha256": "4e7dd1bb30be71f44da6362a0780b663d7a26d523020c99c3902df24eed6adcc",
+      "bytes": 3073
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/docs/img/diablo_robot_render.jpg",
+      "repository_path": "diablo_ws/src/diablo_ros2/docs/img/diablo_robot_render.jpg",
+      "sha256": "1f0cf2b8bb97eb427b24b4f5b8dabb9fb13266e3555a90f794f7e267ca8a0ee1",
+      "bytes": 1031051
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/docs/img/diablo_rviz_launch.png",
+      "repository_path": "diablo_ws/src/diablo_ros2/docs/img/diablo_rviz_launch.png",
+      "sha256": "93ab33b41e77ad50e4e46174f5d75d59e5346aed0d5953976b5505dfb73f0f26",
+      "bytes": 192565
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/docs/img/rviz_plugin.png",
+      "repository_path": "diablo_ws/src/diablo_ros2/docs/img/rviz_plugin.png",
+      "sha256": "745ea26c70b17de7205ea4a54704f83d8ed50e0459e5e6f5770df687f012aee2",
+      "bytes": 33637
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/diablo_ros2/LICENSE",
+      "repository_path": "diablo_ws/src/diablo_ros2/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/system_monitor/package.xml",
+      "repository_path": "diablo_ws/src/system_monitor/package.xml",
+      "sha256": "05d28b117477ebb1e9a7badd75be5d3af1eef175f6a1b2a60c31988abec119ec",
+      "bytes": 708
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/system_monitor/resource/system_monitor",
+      "repository_path": "diablo_ws/src/system_monitor/resource/system_monitor",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/system_monitor/setup.cfg",
+      "repository_path": "diablo_ws/src/system_monitor/setup.cfg",
+      "sha256": "8e1f5cd655d003d9f4c413894d567b671f7e59775ba0000d081b20b9967c691c",
+      "bytes": 97
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/system_monitor/setup.py",
+      "repository_path": "diablo_ws/src/system_monitor/setup.py",
+      "sha256": "633a73dc3b0fb2607fd0a1004ce753415a8171f15b07569615d0744b25e17434",
+      "bytes": 734
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/system_monitor/system_monitor/__init__.py",
+      "repository_path": "diablo_ws/src/system_monitor/system_monitor/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/system_monitor/system_monitor/topicpub.py",
+      "repository_path": "diablo_ws/src/system_monitor/system_monitor/topicpub.py",
+      "sha256": "f2c8b10e80cb938e7c8bb90078216f408cbfbab981bc40fbd52ac2219eae2692",
+      "bytes": 1136
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/system_monitor/system_monitor/yolozkrotate.py",
+      "repository_path": "diablo_ws/src/system_monitor/system_monitor/yolozkrotate.py",
+      "sha256": "6ee3bc1624990059a4e2460d222946d0010db3240002ac3ed07242cca9740b56",
+      "bytes": 6036
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/system_monitor/test/test_copyright.py",
+      "repository_path": "diablo_ws/src/system_monitor/test/test_copyright.py",
+      "sha256": "977a2313a0ae218ef9e2b944347d2b8f7aba43447283d2a832391f9904fd37e9",
+      "bytes": 790
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/system_monitor/test/test_flake8.py",
+      "repository_path": "diablo_ws/src/system_monitor/test/test_flake8.py",
+      "sha256": "37a813a0507f0ce51a2d0b57312d2cc078a0307a3ca85580ea801b0d2f9755d2",
+      "bytes": 884
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/diablo_ws/src/system_monitor/test/test_pep257.py",
+      "repository_path": "diablo_ws/src/system_monitor/test/test_pep257.py",
+      "sha256": "e8b88d49ee296987b1b40069f81019b5fa09b1aa1bfee9a1faae45bb5cf53eda",
+      "bytes": 803
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/benchmark_policy_runtime.py",
+      "repository_path": "rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/benchmark_policy_runtime.py",
+      "sha256": "f5656e5cd54a10d90ad32847b38cadcedf794d5ac6a0f8389a04d5e5049f5718",
+      "bytes": 5981
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/control_core.py",
+      "repository_path": "rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/control_core.py",
+      "sha256": "6e50d31961f9b53ba9e5a818b1c26bbba81c3c1937b3cf30d6a17cc82581e1dc",
+      "bytes": 5173
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/joint_ctrl_protocol.h",
+      "repository_path": "rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/joint_ctrl_protocol.h",
+      "sha256": "2d7d2fde77bfcfaa57e046c2063b484de89b5eb417d9bc663072bd5035d10153",
+      "bytes": 2308
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/joint_protocol.py",
+      "repository_path": "rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/joint_protocol.py",
+      "sha256": "4ac4e5df3b1807108f499ce83073b767a39c13a5341f3d20cd7d764a61f8d9bd",
+      "bytes": 5264
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/README.md",
+      "repository_path": "rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/README.md",
+      "sha256": "71ce81e76209cf18ce43df7b446c6d65894d96b949f9b32b9c99e9b7511acea2",
+      "bytes": 7150
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/runtime_benchmark.json",
+      "repository_path": "rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/runtime_benchmark.json",
+      "sha256": "ac666085201e7f61dd6aa793d9741c838e919067add87e18b74de786abde45e6",
+      "bytes": 3059
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/test_control_core.py",
+      "repository_path": "rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/test_control_core.py",
+      "sha256": "bf5f466a8bf0c0b60b94490305db1ac34cb8c3d057c6f821b0d7ef74d810ae72",
+      "bytes": 2906
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/test_joint_protocol.py",
+      "repository_path": "rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/test_joint_protocol.py",
+      "sha256": "19cedd2d92533912dbd0edc03a3e978ab7d6962401deae3fac0b068c6a6cf905",
+      "bytes": 2019
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/verify_wire_layout.cpp",
+      "repository_path": "rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/verify_wire_layout.cpp",
+      "sha256": "90dcf5fbc064e64d0baaa54f3ea203450a4daa66087b0df354c2a34f4e4719ee",
+      "bytes": 1839
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/wire_check_result.json",
+      "repository_path": "rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/wire_check_result.json",
+      "sha256": "1865d21931157cb0d03d7db392d2df481509d5dfdf57f53b2578fdf9d1be8d5e",
+      "bytes": 298
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/wire_layout.json",
+      "repository_path": "rl_deploy/diablo_probe_ws/diablo_ros2_rl_port/wire_layout.json",
+      "sha256": "e37ca309180d499f046ed0ca9afe9c44ccc6aa9ab2ff3f9d9e43bed9fea0ace9",
+      "bytes": 185
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/diablo_ros2_shadow_20261024.py",
+      "repository_path": "rl_deploy/diablo_probe_ws/diablo_ros2_shadow_20261024.py",
+      "sha256": "ff38cd343fdaad540887de401e91dbd68e5871cf6e8e03125794c92f6d829136",
+      "bytes": 14207
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/diablo_ros2_state_probe_20261024.py",
+      "repository_path": "rl_deploy/diablo_probe_ws/diablo_ros2_state_probe_20261024.py",
+      "sha256": "e6c7f473df28216fbced6fb6acc6e01bed375fc8b17b8a124c48c60c63b6d296",
+      "bytes": 7387
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/rl_shadow_optimized_result.json",
+      "repository_path": "rl_deploy/diablo_probe_ws/rl_shadow_optimized_result.json",
+      "sha256": "9af83c9ce187f1cd61c9971d7ed75e1a223feacc631c20ed0e398d9bfa4ab38f",
+      "bytes": 5890
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/rl_shadow_result.json",
+      "repository_path": "rl_deploy/diablo_probe_ws/rl_shadow_result.json",
+      "sha256": "9232e1ae7b26b7a2a590072e929e27df025d95fec9557943d076e7a00ea70e68",
+      "bytes": 5757
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/rl_state_probe.json",
+      "repository_path": "rl_deploy/diablo_probe_ws/rl_state_probe.json",
+      "sha256": "4fb242fe8f5fe248eaae4ba35c07e1bd8422517eec7c24fd1f3a318e7af2351a",
+      "bytes": 7344
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/rl_state_standing.json",
+      "repository_path": "rl_deploy/diablo_probe_ws/rl_state_standing.json",
+      "sha256": "22bb8de61e28efbb971958d6623ab1c47d867e2bce48501f7a6da73170fa9076",
+      "bytes": 7482
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/src/diablo_telemetry_probe/CMakeLists.txt",
+      "repository_path": "rl_deploy/diablo_probe_ws/src/diablo_telemetry_probe/CMakeLists.txt",
+      "sha256": "60328714a277a50c7f89701195a0a8a1b1dc519633b4826d8afa670707c8b4d1",
+      "bytes": 613
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/src/diablo_telemetry_probe/package.xml",
+      "repository_path": "rl_deploy/diablo_probe_ws/src/diablo_telemetry_probe/package.xml",
+      "sha256": "51617833558a5727dbb22651e17cb979c416c59e144a75a7bea5fcdc227e8edc",
+      "bytes": 518
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/src/diablo_telemetry_probe/README.md",
+      "repository_path": "rl_deploy/diablo_probe_ws/src/diablo_telemetry_probe/README.md",
+      "sha256": "f316a251e1988acfd91198134530fb7b5f4c6ab2c4d01a27b316b4c1ce2ea321",
+      "bytes": 2306
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/src/diablo_telemetry_probe/src/telemetry_main.cpp",
+      "repository_path": "rl_deploy/diablo_probe_ws/src/diablo_telemetry_probe/src/telemetry_main.cpp",
+      "sha256": "89cc35213450cf31d45054713d3bb8c3c7338161e275072f42ae3044e60c9e35",
+      "bytes": 2090
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_probe_ws/STAGE2_README.md",
+      "repository_path": "rl_deploy/diablo_probe_ws/STAGE2_README.md",
+      "sha256": "f3856c26e6c6fbd4662aaa51eba88406a27e06094973fdc25141fed806f8730b",
+      "bytes": 6157
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_x3_policy_probe_20261023/diablo_policy_probe_20261023.py",
+      "repository_path": "rl_deploy/policy_probe/diablo_policy_probe_20261023.py",
+      "sha256": "3e292a9136c6903fbb79f8d4832de20684ed3fbfc20f241f89caa00911d37949",
+      "bytes": 4097
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_x3_policy_probe_20261023/integrated_policy_3k.pt",
+      "repository_path": "rl_deploy/policy_probe/integrated_policy_3k.pt",
+      "sha256": "c4a1fa8bb698fbcf17e5b671c45a9263c20168bd691ad3121a2418b4598b7467",
+      "bytes": 174620
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_x3_policy_probe_20261023/README.md",
+      "repository_path": "rl_deploy/policy_probe/README.md",
+      "sha256": "1c7cf40f873c6ad0b0d5b44c50e479d1373f2a07a849a7a12ef9832a24c2b420",
+      "bytes": 2551
+    },
+    {
+      "original_board_path": "/root/diablo-base-ros2/rl_deploy/diablo_x3_policy_probe_20261023/SHA256SUMS",
+      "repository_path": "rl_deploy/policy_probe/SHA256SUMS",
+      "sha256": "b7f443a4aada8780ffa059e39bfb4967b0815cf98439c7e5282ea1b07bbaf7a1",
+      "bytes": 264
+    }
+  ]
+}

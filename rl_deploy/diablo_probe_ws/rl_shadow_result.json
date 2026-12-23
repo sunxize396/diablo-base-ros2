@@ -1,0 +1,254 @@
+{
+  "probe": "diablo_ros2_shadow_20261024",
+  "scope": "SHADOW ONLY; no command publishers/serial",
+  "status": "SHADOW_RUN_REQUIRES_CALIBRATION",
+  "reference": {
+    "mapping_verified": false,
+    "mapping_source": "L-SY/diablo_rl_deploy DiabloHW.h reference, modulo-2pi leg phases",
+    "leg_order": [
+      "left_hip",
+      "left_knee",
+      "right_hip",
+      "right_knee"
+    ],
+    "motor_order": [
+      "left_hip",
+      "left_knee",
+      "left_wheel",
+      "right_hip",
+      "right_knee",
+      "right_wheel"
+    ],
+    "reference_leg_zero_phases_rad": [
+      1.12,
+      2.8,
+      1.12,
+      2.8
+    ],
+    "leg_signs": [
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "velocity_signs": [
+      -1.0,
+      -1.0,
+      1.0,
+      -1.0,
+      -1.0,
+      1.0
+    ],
+    "limitations": [
+      "Reference signs/zeros and IMU axes/gyro units require physical calibration.",
+      "Previous actions are shadow predictions, not actions applied by the stock controller.",
+      "Repeated/stale feedback and actual callback timing differ from simulation.",
+      "Header time is publication time, not MCU acquisition time.",
+      "Scaled outputs are reference position/velocity targets, not torques; nothing is transmitted."
+    ]
+  },
+  "commands": [
+    0.0,
+    0.0,
+    0.3
+  ],
+  "model_sha256": "c4a1fa8bb698fbcf17e5b671c45a9263c20168bd691ad3121a2418b4598b7467",
+  "torch": "2.4.1",
+  "first_prediction": {
+    "status_feedback": {
+      "ctrl_mode_msg": 1,
+      "robot_mode_msg": 2,
+      "error_msg": 0,
+      "warning_msg": 0
+    },
+    "candidate_obs_25": [
+      0.0029239805880934,
+      -0.0014827068662270904,
+      0.0,
+      -0.008349968430870446,
+      0.0025620264149571253,
+      -0.9999618562964552,
+      0.0,
+      0.0,
+      1.5,
+      0.03681450208555035,
+      0.006814702357156509,
+      0.049999947547912704,
+      0.010000038146972479,
+      -0.0,
+      -0.0,
+      0.0,
+      -0.0,
+      -0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "quaternion_norm": 1.000000052629336,
+    "projected_gravity": [
+      -0.008349968430870446,
+      0.0025620264149571253,
+      -0.9999618562964552
+    ],
+    "reference_leg_positions_rad": [
+      0.03681450208555035,
+      0.006814702357156509,
+      0.049999947547912704,
+      0.010000038146972479
+    ],
+    "reference_joint_velocities_rad_s": [
+      -0.0,
+      -0.0,
+      0.0,
+      -0.0,
+      -0.0,
+      0.0
+    ],
+    "raw_actions": [
+      -0.209848091006279,
+      3.3256123065948486,
+      -1.2001640796661377,
+      -0.22991609573364258,
+      3.521646022796631,
+      -0.852257251739502
+    ],
+    "scaled_reference_targets": [
+      -0.1049240455031395,
+      1.6628061532974243,
+      -12.001640796661377,
+      -0.11495804786682129,
+      1.7608230113983154,
+      -8.52257251739502
+    ],
+    "latent": [
+      0.2748677730560303,
+      -0.08893376588821411,
+      -2.88800048828125,
+      0.6188265085220337
+    ],
+    "feedback_age_ms": [
+      10.069076000036148,
+      3.8666220000322937
+    ],
+    "receipt_skew_ms": 6.202454000003854
+  },
+  "last_prediction": {
+    "status_feedback": {
+      "ctrl_mode_msg": 1,
+      "robot_mode_msg": 2,
+      "error_msg": 0,
+      "warning_msg": 0
+    },
+    "candidate_obs_25": [
+      -0.0007679283153265715,
+      0.0019452616106718779,
+      0.0,
+      -0.007835486772715847,
+      0.0024942617072345897,
+      -0.9999661913312722,
+      0.0,
+      0.0,
+      1.5,
+      0.03681450208555035,
+      0.006814702357156509,
+      0.049999947547912704,
+      0.010000038146972479,
+      -0.0,
+      -0.0,
+      0.0,
+      -0.0,
+      -0.0,
+      0.0,
+      0.057210203260183334,
+      5.776517391204834,
+      -0.400439590215683,
+      0.30630260705947876,
+      6.617454528808594,
+      0.5889822840690613
+    ],
+    "quaternion_norm": 1.0000000327626861,
+    "projected_gravity": [
+      -0.007835486772715847,
+      0.0024942617072345897,
+      -0.9999661913312722
+    ],
+    "reference_leg_positions_rad": [
+      0.03681450208555035,
+      0.006814702357156509,
+      0.049999947547912704,
+      0.010000038146972479
+    ],
+    "reference_joint_velocities_rad_s": [
+      -0.0,
+      -0.0,
+      0.0,
+      -0.0,
+      -0.0,
+      0.0
+    ],
+    "raw_actions": [
+      0.060862477868795395,
+      5.777523040771484,
+      -0.38752058148384094,
+      0.31038472056388855,
+      6.615223407745361,
+      0.6020256280899048
+    ],
+    "scaled_reference_targets": [
+      0.030431238934397697,
+      2.888761520385742,
+      -3.8752058148384094,
+      0.15519236028194427,
+      3.3076117038726807,
+      6.020256280899048
+    ],
+    "latent": [
+      -1.6903480291366577,
+      0.003825359046459198,
+      1.2820680141448975,
+      0.8779840469360352
+    ],
+    "feedback_age_ms": [
+      1.3691660001313721,
+      11.644869000065228
+    ],
+    "receipt_skew_ms": 10.275702999933856
+  },
+  "elapsed_seconds": 20.000667543999953,
+  "requested_policy_hz": 100,
+  "valid_predictions": 1846,
+  "effective_valid_prediction_hz": 92.70495191550098,
+  "valid_interval_ms": {
+    "mean": 10.786910292682999,
+    "p99": 24.774486000069373,
+    "max": 54.808586000035575
+  },
+  "forward_only_ms": {
+    "mean": 6.791457062834629,
+    "p99": 19.496653000032893,
+    "max": 48.42371599988837
+  },
+  "callback_work_ms_excludes_executor_wait": {
+    "mean": 8.07114421939244,
+    "p99": 23.298987000089255,
+    "max": 50.307048000149734
+  },
+  "received": {
+    "imu": 843,
+    "motors": 877,
+    "status": 200
+  },
+  "skips": {
+    "waiting_for_feedback": 8,
+    "policy_gap_over_50ms": 1,
+    "receipt_skew_over_50ms": 3
+  },
+  "history_resets": 4,
+  "reused_feedback_ticks": 566,
+  "max_feedback_age_ms": 61.655510000036884,
+  "max_pair_receipt_skew_ms": 48.41151200002969
+}

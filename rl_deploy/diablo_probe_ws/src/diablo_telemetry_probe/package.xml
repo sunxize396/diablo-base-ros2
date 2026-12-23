@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>diablo_telemetry_probe</name>
+  <version>0.0.1</version>
+  <description>Separate telemetry entry point for the existing DIABLO ROS2 SDK.</description>
+  <maintainer email="maintainer@example.com">Project maintainer</maintainer>
+  <license>UNLICENSED</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>diablo_utils</depend>
+  <depend>diablo_body</depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

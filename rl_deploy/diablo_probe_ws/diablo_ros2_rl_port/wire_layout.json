@@ -1,0 +1,7 @@
+{
+  "feedback_size": 65,
+  "torque_size": 18,
+  "mode_header_size": 12,
+  "mode_header_hex": "ac0a282a0000000000000000",
+  "sample_torque_hex": "aabb2a0000004100bfff8f0271fd8e4230ce"
+}

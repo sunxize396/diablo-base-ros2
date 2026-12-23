@@ -1,0 +1,271 @@
+{
+  "probe": "diablo_ros2_state_probe_20261024",
+  "posture_user_note": "not recorded",
+  "scope": "ROS feedback subscriptions only; no serial/actuator/policy commands",
+  "ros_domain_id_env": "5",
+  "status": "DATA_RECEIVED_REVIEW_REQUIRED",
+  "topics": {
+    "imu": {
+      "topic": "/diablo/sensor/Imu",
+      "messages": 855,
+      "publishers_visible_at_end": 1,
+      "receive_hz": 42.72052780956389,
+      "max_receive_gap_ms": 63.319830000011734,
+      "zero_stamps": 0,
+      "duplicate_stamps": 0,
+      "backwards_stamps": 0,
+      "nonfinite_values": 0,
+      "header_age_ms_mean": 4.257054348538012,
+      "header_age_ms_max": 19.112032,
+      "first_message": {
+        "header": {
+          "stamp": {
+            "sec": 1792830124,
+            "nanosec": 132939111
+          },
+          "frame_id": "diablo_robot"
+        },
+        "orientation": {
+          "x": -0.00146035838406533,
+          "y": -0.005202237982302904,
+          "z": 1.1104725672339555e-05,
+          "w": 0.9999854564666748
+        },
+        "orientation_covariance": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "angular_velocity": {
+          "x": -0.0126386983320117,
+          "y": -0.004982894752174616,
+          "z": 0.0
+        },
+        "angular_velocity_covariance": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "linear_acceleration": {
+          "x": 0.0120849609375,
+          "y": -0.00732421875,
+          "z": 0.98876953125
+        },
+        "linear_acceleration_covariance": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "last_message": {
+        "header": {
+          "stamp": {
+            "sec": 1792830144,
+            "nanosec": 132892202
+          },
+          "frame_id": "diablo_robot"
+        },
+        "orientation": {
+          "x": -0.001356388907879591,
+          "y": -0.005161489825695753,
+          "z": 1.2435443750291597e-05,
+          "w": 0.9999858140945435
+        },
+        "orientation_covariance": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "angular_velocity": {
+          "x": 0.0030503589659929276,
+          "y": -0.0007417937740683556,
+          "z": 0.0
+        },
+        "angular_velocity_covariance": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "linear_acceleration": {
+          "x": 0.01336669921875,
+          "y": -0.0010986328125,
+          "z": 0.9862060546875
+        },
+        "linear_acceleration_covariance": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "quaternion_norm_range": [
+        0.9999999567340027,
+        1.0000000975421657
+      ],
+      "invalid_quaternion_norms": 0
+    },
+    "motors": {
+      "topic": "/diablo/sensor/Motors",
+      "messages": 871,
+      "publishers_visible_at_end": 1,
+      "receive_hz": 43.54257853060196,
+      "max_receive_gap_ms": 65.56600500005061,
+      "zero_stamps": 0,
+      "duplicate_stamps": 0,
+      "backwards_stamps": 0,
+      "nonfinite_values": 0,
+      "header_age_ms_mean": 4.331151123995408,
+      "header_age_ms_max": 10.670583,
+      "first_message": {
+        "header": {
+          "stamp": {
+            "sec": 1792830124,
+            "nanosec": 157672832
+          },
+          "frame_id": "diablo_robot"
+        },
+        "left_hip_enc_rev": 1,
+        "left_hip_pos": -5.210000038146973,
+        "left_hip_vel": 0.0,
+        "left_hip_iq": -0.30000001192092896,
+        "left_knee_enc_rev": 1,
+        "left_knee_pos": -3.4700000286102295,
+        "left_knee_vel": 0.0,
+        "left_knee_iq": -5.25,
+        "left_wheel_enc_rev": -1,
+        "left_wheel_pos": 6.010000228881836,
+        "left_wheel_vel": 0.0,
+        "left_wheel_iq": -0.019999999552965164,
+        "right_hip_enc_rev": 0,
+        "right_hip_pos": 1.0700000524520874,
+        "right_hip_vel": 0.0,
+        "right_hip_iq": 0.18000000715255737,
+        "right_knee_enc_rev": 0,
+        "right_knee_pos": 2.7899999618530273,
+        "right_knee_vel": 0.0,
+        "right_knee_iq": -4.909999847412109,
+        "right_wheel_enc_rev": 0,
+        "right_wheel_pos": -2.509999990463257,
+        "right_wheel_vel": 0.0,
+        "right_wheel_iq": -0.009999999776482582,
+        "left_leg_length": 0.04621059074997902,
+        "right_leg_length": 0.04896983504295349
+      },
+      "last_message": {
+        "header": {
+          "stamp": {
+            "sec": 1792830144,
+            "nanosec": 137788471
+          },
+          "frame_id": "diablo_robot"
+        },
+        "left_hip_enc_rev": 1,
+        "left_hip_pos": -5.210000038146973,
+        "left_hip_vel": 0.0,
+        "left_hip_iq": -0.3199999928474426,
+        "left_knee_enc_rev": 1,
+        "left_knee_pos": -3.4700000286102295,
+        "left_knee_vel": 0.0,
+        "left_knee_iq": -5.25,
+        "left_wheel_enc_rev": -1,
+        "left_wheel_pos": 6.010000228881836,
+        "left_wheel_vel": 0.0,
+        "left_wheel_iq": -0.009999999776482582,
+        "right_hip_enc_rev": 0,
+        "right_hip_pos": 1.0700000524520874,
+        "right_hip_vel": 0.0,
+        "right_hip_iq": 0.1599999964237213,
+        "right_knee_enc_rev": 0,
+        "right_knee_pos": 2.7899999618530273,
+        "right_knee_vel": 0.0,
+        "right_knee_iq": -4.909999847412109,
+        "right_wheel_enc_rev": 0,
+        "right_wheel_pos": -2.509999990463257,
+        "right_wheel_vel": 0.0,
+        "right_wheel_iq": -0.019999999552965164,
+        "left_leg_length": 0.04621059074997902,
+        "right_leg_length": 0.04896983504295349
+      }
+    },
+    "status": {
+      "topic": "/diablo/sensor/Body_state",
+      "messages": 200,
+      "publishers_visible_at_end": 1,
+      "receive_hz": 10.00023554122624,
+      "max_receive_gap_ms": 109.94580300001644,
+      "zero_stamps": 0,
+      "duplicate_stamps": 0,
+      "backwards_stamps": 0,
+      "nonfinite_values": 0,
+      "header_age_ms_mean": 4.905911805,
+      "header_age_ms_max": 12.094172,
+      "first_message": {
+        "header": {
+          "stamp": {
+            "sec": 1792830124,
+            "nanosec": 219671698
+          },
+          "frame_id": "diablo_robot"
+        },
+        "ctrl_mode_msg": 1,
+        "robot_mode_msg": 2,
+        "error_msg": 0,
+        "warning_msg": 0
+      },
+      "last_message": {
+        "header": {
+          "stamp": {
+            "sec": 1792830144,
+            "nanosec": 119740693
+          },
+          "frame_id": "diablo_robot"
+        },
+        "ctrl_mode_msg": 1,
+        "robot_mode_msg": 2,
+        "error_msg": 0,
+        "warning_msg": 0
+      }
+    }
+  },
+  "limitations": [
+    "Receive rate is not hardware sampling rate.",
+    "Header age measures publisher timestamp age, not original MCU sample age.",
+    "Motor sign/zero/kinematic mapping and IMU axes are not validated by this probe."
+  ],
+  "elapsed_seconds": 20.000113758999987
+}

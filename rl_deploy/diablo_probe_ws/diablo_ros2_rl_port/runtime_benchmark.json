@@ -1,0 +1,53 @@
+{
+  "scope": "Numeric/performance experiment only; no model file overwritten",
+  "threads": 1,
+  "iterations": 500,
+  "variants": {
+    "original_no_grad": {
+      "status": "EQUIVALENT_ON_TEST_CASES",
+      "max_abs_error": 0.0,
+      "forward_ms": {
+        "mean": 6.453075102018374,
+        "p99": 22.770064999804163,
+        "max": 50.40831799988155,
+        "over_10ms": 14
+      }
+    },
+    "original_inference_mode": {
+      "status": "EQUIVALENT_ON_TEST_CASES",
+      "max_abs_error": 0.0,
+      "forward_ms": {
+        "mean": 6.1797063699996215,
+        "p99": 15.67142200019589,
+        "max": 43.024676000186446,
+        "over_10ms": 13
+      }
+    },
+    "frozen_inference_mode": {
+      "status": "EQUIVALENT_ON_TEST_CASES",
+      "max_abs_error": 0.0,
+      "forward_ms": {
+        "mean": 5.983155177982553,
+        "p99": 8.783237999978155,
+        "max": 23.9639769997666,
+        "over_10ms": 5
+      }
+    },
+    "optimized_inference_mode": {
+      "status": "EQUIVALENT_ON_TEST_CASES",
+      "max_abs_error": 0.0,
+      "forward_ms": {
+        "mean": 0.6339056539945886,
+        "p99": 1.061485999798606,
+        "max": 1.3771740000265709,
+        "over_10ms": 0
+      }
+    }
+  },
+  "torch": "2.4.1",
+  "model_sha256": "c4a1fa8bb698fbcf17e5b671c45a9263c20168bd691ad3121a2418b4598b7467",
+  "torch_build": "PyTorch built with:\n  - GCC 10.2\n  - C++ Version: 201703\n  - Intel(R) MKL-DNN v3.4.2 (Git Hash 1137e04ec0b5251ca2b4400a4fd3c667ce843d67)\n  - OpenMP 201511 (a.k.a. OpenMP 4.5)\n  - LAPACK is enabled (usually provided by MKL)\n  - NNPACK is enabled\n  - CPU capability usage: NO AVX\n  - Build settings: BLAS_INFO=open, BUILD_TYPE=Release, CXX_COMPILER=/opt/rh/devtoolset-10/root/usr/bin/c++, CXX_FLAGS= -D_GLIBCXX_USE_CXX11_ABI=0 -fabi-version=11 -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOCUPTI -DLIBKINETO_NOROCTRACER -DUSE_PYTORCH_QNNPACK -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -O2 -fPIC -Wall -Wextra -Werror=return-type -Werror=non-virtual-dtor -Werror=bool-operation -Wnarrowing -Wno-missing-field-initializers -Wno-type-limits -Wno-array-bounds -Wno-unknown-pragmas -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -Wno-strict-overflow -Wno-strict-aliasing -Wno-stringop-overflow -Wsuggest-override -Wno-psabi -Wno-error=pedantic -Wno-error=old-style-cast -Wno-missing-braces -fdiagnostics-color=always -faligned-new -Wno-unused-but-set-variable -Wno-maybe-uninitialized -fno-math-errno -fno-trapping-math -Werror=format -Wno-stringop-overflow, LAPACK_INFO=open, TORCH_VERSION=2.4.1, USE_CUDA=OFF, USE_CUDNN=OFF, USE_CUSPARSELT=OFF, USE_EXCEPTION_PTR=1, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, \n",
+  "input_cases": "zero, recorded first/last repeated history, and 7 seeded synthetic perturbations; last full real history was not recorded",
+  "first_prediction_replay_max_abs_error": 0.0,
+  "status": "BENCHMARK_COMPLETED_REVIEW_REQUIRED"
+}
